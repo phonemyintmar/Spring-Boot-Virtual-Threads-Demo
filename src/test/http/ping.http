@@ -1,0 +1,4 @@
+### Ping API
+GET http://localhost:8080/ping
+
+#This needs premium
